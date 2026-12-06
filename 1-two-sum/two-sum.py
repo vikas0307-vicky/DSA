@@ -1,11 +1,17 @@
 class Solution(object):
-    def twoSum(self, nums, target):
-        n=len(nums)
+    def twoSum(self, a, target):
+        n = len(a)
         d={}
         for i in range(n):
-            r = target - nums[i]
+            r = target - a[i]
             if r in d:
-                return d[r],i
-            d[nums[i]] = i
- 
-        
+                return [d[r],i]
+            d[a[i]] = i
+
+        # n =len(a)
+        # d={}
+        # for i in range(n):
+        #     r = target - a[i]
+        #     if r in d:
+        #         return [d[r],i]
+        #     d[a[i]]=i
