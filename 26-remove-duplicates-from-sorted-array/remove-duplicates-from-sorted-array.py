@@ -1,12 +1,13 @@
 class Solution(object):
     def removeDuplicates(self, nums):
-        j = 0
-        for i in range(1,len(nums)):
-            if nums[i] != nums[j]:
-                j = j + 1
-                nums[j] = nums[i]
-        return j + 1 
-
-
-
-
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        n = len(nums)
+        w = 1
+        for i in range(1,n):
+            if nums[i] != nums[i-1]:
+                nums[w] = nums[i]
+                w += 1
+        return w
